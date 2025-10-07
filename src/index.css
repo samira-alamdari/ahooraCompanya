@@ -1,0 +1,5 @@
+@import "tailwindcss";
+input[disabled]{
+    opacity: .7;
+    pointer-events: none;
+}

@@ -1,0 +1,29 @@
+{
+    "users": [
+      {
+        "id": 1,
+        "email": "admin@test.com",
+        "password": "password123",
+        "fullName": "samira alamdari",
+        "mobile": "09123456789"
+      }
+    ],
+    "products": [
+      {
+        "id": 101,
+        "name": "لپ‌تاپ گیمینگ",
+        "price": 45000000,
+        "stock": 15,
+        "description": "یک لپ‌تاپ قدرتمند برای بازی‌های روز.",
+        "createdAt": "2024-01-10T10:00:00Z"
+      },
+      {
+        "id": 102,
+        "name": "موس بی‌سیم",
+        "price": 850000,
+        "stock": 50,
+        "description": "موس ارگونومیک با اتصال سریع.",
+        "createdAt": "2024-01-11T12:30:00Z"
+      }
+    ]
+  }
